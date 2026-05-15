@@ -1,0 +1,26 @@
+# t = (1,23,3,4,54,667,7,7,7,7)
+# # # print(len(t))
+# # print(t[2])
+# # t[4]
+# # print(t)
+# # print(type(t)) 
+# print(t[1:3])
+# print(t.index(23))
+# # print(t.count(7))
+
+# student = ('a','b','e','r','a','a')
+# student.sort()
+# print(student)
+# print(len(student))
+# tup1 = (1,2,2,2,43)
+# tup2 = (1,1,2,2)
+# add = (tup1+tup2)
+# print(add)
+# tup = tup1[3]
+# print(tup)tu
+# t = tup1.count(2)
+# print(t)
+t = (2,2,2,2,2,2,21,1,1,2,233,4,5,6,6,)
+ts = t.index(21)
+print(ts)
+print(t.count(2))
